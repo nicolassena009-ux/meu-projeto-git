@@ -1,0 +1,5 @@
+(git add .) Adiciona TODOS os arquivos modificados ao stage.
+
+(git init) Inicializa um repositório Git em uma pasta existente.
+
+(git status) Mostra arquivos modificados, novos e em stage.
